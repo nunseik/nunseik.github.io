@@ -47,6 +47,6 @@ Ask *"is it safe to park here tonight?"* in plain Portuguese. It runs on its own
 
 ## How I work on it with AI
 - **`mapa-ops` MCP** (14 tools): agents deploy, read logs and query production through typed tools. Writes ask first.
-- **[`memoryctl`](/tools/memoryctl/):** shared project memory. It's what made building this solo possible. 799 items in 7 months.
+- **[`memoryctl`](/tools/memoryctl/):** shared project memory. It's what made building this solo possible. 799 items in 7 months. Now [open source](https://github.com/nunseik/memoryctl).
 - **Review gate:** risky changes need a Codex logic review before commit.
 - **`/ux-review`:** an agent uses the app as a real person on iPhone, Android and desktop.
