@@ -7,7 +7,7 @@ started: 2026-03
 status: live
 stack: [Go, PostgreSQL, PostGIS, sqlc, Python, Flutter, Dart, Swift, Kotlin, MapLibre GL, Caddy, multilingual-e5, MCP]
 stats:
-  - { label: police reports indexed, value: 1.8M+ }
+  - { label: crime records indexed, value: 4M+ }
   - { label: commits since March, value: '1,000+' }
   - { label: lines of code, value: ~63k }
   - { label: Go test files, value: '149' }
@@ -37,7 +37,7 @@ SSP-SP publishes every police report as huge spreadsheets: UTF-16 text named `.x
                                          e5 embedding sidecar ◄─────────────┘
 ```
 
-- **ETL:** 5-step geocoding fallback with a Postgres cache. 82% of reports get precise coordinates.
+- **ETL:** removes about 1M duplicate rows from 5M+ loaded, and fills in missing coordinates with a 5-step geocoding fallback and a Postgres cache. Counting the coordinates SSP-SP provides, about 97% of records are mapped, about 79% at street level or better.
 - **Go backend:** one binary with the web map built in, on a free 1 GB VM.
 - **Sentinel app:** tracks risk as you move, with GPS tuned to save battery. Risk shows in the Dynamic Island and the lock screen. Location stays on the phone.
 - **News:** RSS classified by crime and city, turned into indexable city pages.
